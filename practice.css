@@ -1,0 +1,88 @@
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        
+        :root {
+            --spotify-green: #1ed760;
+        }
+        
+        * {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .spotify-bg {
+            background-color: #121212;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover.play-button {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2);
+        }
+        
+        .play-button {
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 0.2s ease;
+        }
+        
+        .card-hover:hover .play-button {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        .bottom-bar {
+            background: linear-gradient(to right, #1ed760, #1db954);
+        }
+        
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.spotify-bg {
+  background-color: #121212;
+}
+
+.card {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.3);
+}
+
+/* Click / Active state */
+.card.active {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.3);
+  border: 2px solid #1ed760;
+}
+
+.play-button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3);
+}
+
+/* Play button appears on hover OR when card is active/clicked */
+.card .play-button {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.card:hover .play-button,
+.card.active .play-button {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
